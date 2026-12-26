@@ -6,6 +6,7 @@ window.SITE={
  whatsappTexto:"(16) 99615-9279",
  endpoint:"",
  paginas:[
+  {t:"Licença-paternidade dobra a partir de janeiro de 2027 e poderá chegar a 20 dias em 2029",n:"Nº 21",c:"Trabalho e Direitos",data:"2026-12-26",img:"pagina-21-paternidade.jpg",l:"materia-licenca-paternidade.html",d:"Nova legislação amplia os direitos dos trabalhadores e cria o salário-paternidade, incluindo autônomos e microempreendedores individuais segurados pelo INSS."},
   {t:"Natal sem água: moradores do Ipiranga e Sumarezinho relatam desabastecimento após gestão Ricardo Silva retirar R$ 13,2 milhões do orçamento da SAERP",n:"Nº 20",c:"Ribeirão Preto",data:"2026-12-25",img:"pagina-20-agua.jpg",l:"materia-agua-natal.html",d:"Enquanto famílias enfrentam dificuldades no abastecimento, recursos originalmente destinados ao saneamento foram remanejados para a aquisição de cestas natalinas."},
   {t:"Às vésperas do Natal, gestão Ricardo Silva renova contrato de R$ 20 milhões com agência de publicidade",n:"Nº 19",c:"Ribeirão Preto",data:"2026-12-24",img:"pagina-19-hold.jpg",l:"materia-hold-publicidade.html",d:"Contrato com a Hold Comunicação foi prorrogado até dezembro de 2027. Levantamento do Fora da Manchete identifica mais de R$ 12,5 milhões em investimentos publicitários registrados pela Prefeitura somente entre janeiro e outubro de 2026."},
   {t:"Ricardo Silva determina que Prefeitura não cumpra lei de capacitação de professores para inclusão de alunos autistas",n:"Nº 18",c:"Ribeirão Preto",data:"2026-12-23",img:"pagina-18-autismo.jpg",l:"materia-autismo-decreto.html",d:"Mesmo após a Câmara Municipal derrubar seu veto, prefeito de Ribeirão Preto publica decreto determinando o não cumprimento da legislação voltada à inclusão de estudantes com deficiência."},
@@ -29,6 +30,11 @@ window.SITE={
   {t:"Prefeitura revoga lote de R$ 22,7 milhões em licitação da zeladoria",n:"Post",c:"Licitações",data:"2026-12-19",img:"assets/jornal/post-pregao-211.jpg",l:"materia-pregao-211-zeladoria.html",d:"O Lote 2 do pregão 211/2026 foi revogado. A licitação está no radar do Tribunal de Contas do Estado de São Paulo."}
  ],
  edicoes:[
+  {titulo:"Edição de 26 de dezembro",data:"2026-12-26",video:"",secoes:{
+   "Trabalho e Direitos":[
+    {t:"Licença-paternidade dobra a partir de janeiro de 2027 e poderá chegar a 20 dias em 2029",f:"Lei nº 15.371/2026",d:"Nova legislação amplia os direitos dos trabalhadores e cria o salário-paternidade, incluindo autônomos e microempreendedores individuais segurados pelo INSS.",l:"materia-licenca-paternidade.html"}
+   ]
+  }},
   {titulo:"Edição de 25 de dezembro",data:"2026-12-25",video:"",secoes:{
    "Ribeirão Preto":[
     {t:"Natal sem água: moradores do Ipiranga e Sumarezinho relatam desabastecimento após gestão Ricardo Silva retirar R$ 13,2 milhões do orçamento da SAERP",f:"Decreto nº 252/2026",d:"Enquanto famílias enfrentam dificuldades no abastecimento, recursos originalmente destinados ao saneamento foram remanejados para a aquisição de cestas natalinas.",l:"materia-agua-natal.html"}
@@ -90,6 +96,7 @@ window.SITE={
   }}
  ],
  materias:[
+   {t:"Licença-paternidade dobra a partir de janeiro de 2027 e poderá chegar a 20 dias em 2029",c:"Trabalho e Direitos",data:"2026-12-26",img:"foto-paternidade-hospital.jpg",href:"materia-licenca-paternidade.html"},
    {t:"Natal sem água: moradores do Ipiranga e Sumarezinho relatam desabastecimento após gestão Ricardo Silva retirar R$ 13,2 milhões do orçamento da SAERP",c:"Ribeirão Preto",data:"2026-12-25",img:"foto-agua-torneira.jpg",href:"materia-agua-natal.html"},
    {t:"Às vésperas do Natal, gestão Ricardo Silva renova contrato de R$ 20 milhões com agência de publicidade",c:"Ribeirão Preto",data:"2026-12-24",img:"foto-hold-sede.jpg",href:"materia-hold-publicidade.html"},
    {t:"Ricardo Silva determina que Prefeitura não cumpra lei de capacitação de professores para inclusão de alunos autistas",c:"Ribeirão Preto",data:"2026-12-23",img:"foto-autismo-sala.jpg",href:"materia-autismo-decreto.html"},

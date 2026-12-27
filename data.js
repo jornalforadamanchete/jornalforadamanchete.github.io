@@ -6,6 +6,7 @@ window.SITE={
  whatsappTexto:"(16) 99615-9279",
  endpoint:"",
  paginas:[
+  {t:"DINHEIRO PÚBLICO, LUCRO PRIVADO: Tarcísio aprofunda projeto privatista e prevê R$ 9,3 bilhões para PPPs",n:"Nº 23",c:"Análise política",data:"2026-12-26",img:"pagina-23-ppp.jpg",l:"materia-ppps-orcamento-2027.html",d:"Mesmo diante dos questionamentos sobre os serviços da Sabesp e dos trens metropolitanos, governo paulista prioriza parcerias privadas e amplia compromissos financeiros do Estado com o setor empresarial."},
   {t:"R$ 1,26 milhão em publicidade: gastos da gestão Ricardo Silva repercutem e acendem alerta por fiscalização",n:"Nº 22",c:"Ribeirão Preto",data:"2026-12-26",img:"pagina-22-publicidade.jpg",l:"materia-publicidade-repercussao.html",d:"Valores de maio de 2026 geraram debate nas redes e reforçam a necessidade de a população acompanhar de perto os gastos da Prefeitura."},
   {t:"Licença-paternidade dobra a partir de janeiro de 2027 e poderá chegar a 20 dias em 2029",n:"Nº 21",c:"Trabalho e Direitos",data:"2026-12-26",img:"pagina-21-paternidade.jpg",l:"materia-licenca-paternidade.html",d:"Nova legislação amplia os direitos dos trabalhadores e cria o salário-paternidade, incluindo autônomos e microempreendedores individuais segurados pelo INSS."},
   {t:"Natal sem água: moradores do Ipiranga e Sumarezinho relatam desabastecimento após gestão Ricardo Silva retirar R$ 13,2 milhões do orçamento da SAERP",n:"Nº 20",c:"Ribeirão Preto",data:"2026-12-25",img:"pagina-20-agua.jpg",l:"materia-agua-natal.html",d:"Enquanto famílias enfrentam dificuldades no abastecimento, recursos originalmente destinados ao saneamento foram remanejados para a aquisição de cestas natalinas."},
@@ -32,6 +33,9 @@ window.SITE={
  ],
  edicoes:[
   {titulo:"Edição de 26 de dezembro",data:"2026-12-26",video:"",secoes:{
+   "Análise política":[
+    {t:"DINHEIRO PÚBLICO, LUCRO PRIVADO: Tarcísio aprofunda projeto privatista e prevê R$ 9,3 bilhões para PPPs",f:"Folha de S.Paulo, Alesp",d:"Mesmo diante dos questionamentos sobre os serviços da Sabesp e dos trens metropolitanos, governo paulista prioriza parcerias privadas e amplia compromissos financeiros do Estado com o setor empresarial.",l:"materia-ppps-orcamento-2027.html"}
+   ],
    "Ribeirão Preto":[
     {t:"R$ 1,26 milhão em publicidade: gastos da gestão Ricardo Silva repercutem e acendem alerta por fiscalização",f:"Portal da Transparência",d:"Valores de maio de 2026 geraram debate nas redes e reforçam a necessidade de a população acompanhar de perto os gastos da Prefeitura.",l:"materia-publicidade-repercussao.html"}
    ],
@@ -100,6 +104,7 @@ window.SITE={
   }}
  ],
  materias:[
+   {t:"DINHEIRO PÚBLICO, LUCRO PRIVADO: Tarcísio aprofunda projeto privatista e prevê R$ 9,3 bilhões para PPPs",c:"Análise política",data:"2026-12-26",img:"foto-ppp-coletiva.jpg",href:"materia-ppps-orcamento-2027.html"},
    {t:"R$ 1,26 milhão em publicidade: gastos da gestão Ricardo Silva repercutem e acendem alerta por fiscalização",c:"Ribeirão Preto",data:"2026-12-26",img:"foto-publicidade-prefeito.jpg",href:"materia-publicidade-repercussao.html"},
    {t:"Licença-paternidade dobra a partir de janeiro de 2027 e poderá chegar a 20 dias em 2029",c:"Trabalho e Direitos",data:"2026-12-26",img:"foto-paternidade-hospital.jpg",href:"materia-licenca-paternidade.html"},
    {t:"Natal sem água: moradores do Ipiranga e Sumarezinho relatam desabastecimento após gestão Ricardo Silva retirar R$ 13,2 milhões do orçamento da SAERP",c:"Ribeirão Preto",data:"2026-12-25",img:"foto-agua-torneira.jpg",href:"materia-agua-natal.html"},

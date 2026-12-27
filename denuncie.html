@@ -5,17 +5,17 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="claude:viewport-fit-sides" content="cover">
 <title>Denuncie</title>
-<meta name="description" content="Envie sua denúncia ao Fora do Expediente pelo WhatsApp. Texto, foto ou vídeo. A identidade é preservada.">
-<meta name="claude:search" content="Página de denúncia do Fora do Expediente: instruções e botão grande vermelho para enviar pelo WhatsApp. Vermelho, preto e dourado.">
+<meta name="description" content="Envie sua denúncia ao Fora do Expediente por e-mail. Texto, foto ou vídeo. A identidade é preservada.">
+<meta name="claude:search" content="Página de denúncia do Fora do Expediente: instruções e botão grande vermelho para enviar por e-mail. Vermelho, preto e dourado.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;700&family=Oswald:wght@500;600&display=swap">
 <link rel="icon" type="image/png" href="assets/favicon.png"><link rel="apple-touch-icon" href="assets/studio_logo_sol.png">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <div id="top"></div>
-<main id="main"><section class="s"><div class="wrap"><div class="shead"><span class="label">Canal aberto</span><h2>Denuncie pelo WhatsApp</h2><p>Viu algo errado na cidade, no trabalho ou na gestão pública? Mande para o Fora do Expediente. Texto, foto ou vídeo.</p></div>
-<div class="btns"><a class="btn red wa" id="wa-btn" href="#" target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
-<p class="hint" id="wa-num"></p>
+<main id="main"><section class="s"><div class="wrap"><div class="shead"><span class="label">Canal aberto</span><h2>Denuncie por e-mail</h2><p>Viu algo errado na cidade, no trabalho ou na gestão pública? Mande para o Fora do Expediente. Texto, foto ou vídeo.</p></div>
+<div class="btns"><a class="btn red mail" href="mailto:redacaoforadoexpediente@proton.me">Enviar e-mail</a><button class="btn ghost" type="button" id="cp-mail">Copiar e-mail</button></div>
+<p class="hint">E-mail: <b>redacaoforadoexpediente@proton.me</b></p>
 <ol class="steps" style="margin-top:36px"><li><b>Você envia</b>Conte o que aconteceu, onde e quando. Anexe foto, vídeo ou documento, se tiver.</li><li><b>Nós conferimos</b>Verificamos se há prova e do que se trata.</li><li><b>Apuramos</b>Buscamos documentos e procuramos o outro lado.</li><li><b>Publicamos ou encaminhamos</b>Conteúdo com a fonte, ou envio ao órgão competente.</li></ol>
 <div class="note" style="margin-top:30px"><b>Cuidados ao enviar:</b> não envie dados que não sejam necessários, como CPF ou senhas. Diga na primeira mensagem se quer sigilo. Não publicamos nome, foto, print de conversa ou qualquer dado que identifique quem nos procura, sem autorização.</div></div></section></main>
 <div id="foot"></div>
@@ -24,7 +24,7 @@
 <script src="data.js"></script>
 <script src="cms.js"></script>
 <script src="app.js"></script>
-<script>(function(){var S=window.SITE;var m=encodeURIComponent('Olá, quero fazer uma denúncia ao Fora do Expediente.');document.getElementById('wa-btn').href='https://wa.me/'+S.whatsapp+'?text='+m;document.getElementById('wa-num').textContent='WhatsApp: '+S.whatsappTexto})();</script>
+<script>document.getElementById('cp-mail').onclick=function(){var b=this;navigator.clipboard.writeText('redacaoforadoexpediente@proton.me').then(function(){b.textContent='E-mail copiado'})};</script>
 <script data-goatcounter="https://foradamanchete.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>

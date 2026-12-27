@@ -2,7 +2,8 @@
 function boot(){
 var S=window.SITE||{};
 var LIVE=!!S.endpoint;
-var WA="https://wa.me/"+S.whatsapp+"?text="+encodeURIComponent("Olá, quero enviar uma informação ao Fora do Expediente.");
+var EMAIL=S.email||"redacaoforadoexpediente@proton.me";
+var MAIL="mailto:"+EMAIL+"?subject="+encodeURIComponent("Informação para o Fora do Expediente");
 var PAGES=[["index.html","Início"],["jornal.html","Jornal"],["materias.html","Matérias"],["carrosseis.html","Carrosséis"]].concat(LIVE?[["fiscaliza.html","Fiscaliza"]]:[]).concat([["denuncie.html","Denuncie"]]);
 var cur=(location.pathname.split('/').pop()||'index.html');
 if(!/\.html$/.test(cur))cur='index.html';
@@ -10,7 +11,7 @@ var cp=document.body.getAttribute('data-page')||cur;
 var h=document.getElementById('top');
 if(h){h.className='top';h.innerHTML='<div class="wrap"><a class="brand" href="index.html"><img src="assets/studio_logo_sol.png" alt="" width="46" height="46"><span><b>Fora do Expediente</b><small>Ribeirão Preto</small></span></a><nav aria-label="Principal">'+PAGES.map(function(p){var c=p[0]==cp?' aria-current="page"':'';var k=p[0]=='denuncie.html'?' class="cta"':'';return '<a href="'+p[0]+'"'+c+k+'>'+p[1]+'</a>'}).join('')+'</nav></div>'}
 var f=document.getElementById('foot');
-if(f){f.innerHTML='<footer><div class="wrap"><div><h5>Fora do Expediente</h5><p>Informação, fiscalização e cidadania.</p><small>Conteúdo jornalístico e de opinião. Todo fato publicado cita a fonte, e quem é citado tem espaço para responder.</small></div><div><h5>Canais</h5><p><a href="'+S.youtube+'" target="_blank" rel="noopener">YouTube</a><br><a href="'+S.instagram+'" target="_blank" rel="noopener">Instagram</a></p></div>'+(LIVE?'<div><h5>Participe</h5><p><a href="denuncie.html">Enviar uma denúncia</a><br><a href="fiscaliza.html#cadastro">Ser fiscalizador</a><br><a href="fiscaliza.html#regimento">Regimento</a></p></div>':'<div><h5>Denuncie</h5><p><a href="denuncie.html">Mande pelo WhatsApp</a><br>'+S.whatsappTexto+'<br><small>A identidade de quem fala é preservada.</small></p></div>')+'</div></footer>'}
+if(f){f.innerHTML='<footer><div class="wrap"><div><h5>Fora do Expediente</h5><p>Informação, fiscalização e cidadania.</p><small>Conteúdo jornalístico e de opinião. Todo fato publicado cita a fonte, e quem é citado tem espaço para responder.</small></div><div><h5>Canais</h5><p><a href="'+S.youtube+'" target="_blank" rel="noopener">YouTube</a><br><a href="'+S.instagram+'" target="_blank" rel="noopener">Instagram</a></p></div>'+(LIVE?'<div><h5>Participe</h5><p><a href="denuncie.html">Enviar uma denúncia</a><br><a href="fiscaliza.html#cadastro">Ser fiscalizador</a><br><a href="fiscaliza.html#regimento">Regimento</a></p></div>':'<div><h5>Denuncie</h5><p><a href="denuncie.html">Envie por e-mail</a><br>'+EMAIL+'<br><small>A identidade de quem fala é preservada.</small></p></div>')+'</div></footer>'}
 function fmt(d){try{if(/T/.test(d))return window.CMSLIB.fmtDate(d);var p=d.split('-');return new Date(p[0],p[1]-1,p[2]).toLocaleDateString('pt-BR',{day:'numeric',month:'long',year:'numeric'})}catch(e){return d}}
 function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
 // jornal
@@ -24,10 +25,10 @@ if(DST&&(S.hero||(S.paginas||[]).length)){var u=S.hero||S.paginas[0];DST.innerHT
 // páginas do jornal
 var P=document.getElementById('paginas');
 if(P){var lp=parseInt(P.getAttribute('data-limit')||'99',10);P.innerHTML=(S.paginas||[]).slice(0,lp).map(function(p){return '<a class="thumb" href="'+(p.l||p.img)+'"><img src="'+p.img+'" alt="Página do jornal: '+esc(p.t)+'" loading="lazy"><span>'+esc(p.t)+'</span><small>'+esc(p.n)+' · '+fmt(p.data)+'</small></a>'}).join('')}
-// botões de WhatsApp
-Array.prototype.forEach.call(document.querySelectorAll('a.wa'),function(x){x.href=WA;x.target='_blank';x.rel='noopener'});
+// botões de e-mail para denúncia
+Array.prototype.forEach.call(document.querySelectorAll('a.mail'),function(x){x.href=MAIL});
 // canais em implantação
-if(!LIVE&&/fiscaliza\.html$/.test(location.pathname)){var mm=document.getElementById('main');if(mm)mm.innerHTML='<section class="s"><div class="wrap"><div class="shead"><span class="label">Em breve</span><h2>Canal em implantação</h2><p>Enquanto o formulário não está no ar, envie sua informação pelo <a href="'+WA+'" target="_blank" rel="noopener">WhatsApp</a>. A identidade de quem fala é preservada.</p></div><a class="btn" href="index.html">Voltar ao início</a></div></section>'}
+if(!LIVE&&/fiscaliza\.html$/.test(location.pathname)){var mm=document.getElementById('main');if(mm)mm.innerHTML='<section class="s"><div class="wrap"><div class="shead"><span class="label">Em breve</span><h2>Canal em implantação</h2><p>Enquanto o formulário não está no ar, envie sua informação pelo e-mail <a href="'+MAIL+'">'+EMAIL+'</a>. A identidade de quem fala é preservada.</p></div><a class="btn" href="index.html">Voltar ao início</a></div></section>'}
 // matérias
 var M=document.getElementById('materias');
 var qc=(location.search.match(/[?&]c=([^&]+)/)||[])[1];qc=qc?decodeURIComponent(qc):'';

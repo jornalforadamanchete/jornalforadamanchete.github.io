@@ -2,10 +2,10 @@
 window.SITE={
  instagram:"https://www.instagram.com/canalforadoexpediente",
  youtube:"https://www.youtube.com/@canalforadoexpediente",
- whatsapp:"5516996159279",
- whatsappTexto:"(16) 99615-9279",
+ email:"redacaoforadoexpediente@proton.me",
  endpoint:"",
  paginas:[
+  {t:"R$ 2,38 milhões em 26 dias: gestão Ricardo Silva paga agência de publicidade enquanto moradores cobram serviços",n:"Nº 24",c:"Ribeirão Preto",data:"2026-12-27",img:"pagina-24-publicidade.jpg",l:"materia-publicidade-dezembro.html",d:"Portal da Transparência registra 13 pagamentos à Hold Comunicação entre 1º e 26 de dezembro. Só no dia 17 saíram R$ 1,23 milhão."},
   {t:"DINHEIRO PÚBLICO, LUCRO PRIVADO: Tarcísio aprofunda projeto privatista e prevê R$ 9,3 bilhões para PPPs",n:"Nº 23",c:"Análise política",data:"2026-12-26",img:"pagina-23-ppp.jpg",l:"materia-ppps-orcamento-2027.html",d:"Mesmo diante dos questionamentos sobre os serviços da Sabesp e dos trens metropolitanos, governo paulista prioriza parcerias privadas e amplia compromissos financeiros do Estado com o setor empresarial."},
   {t:"R$ 1,26 milhão em publicidade: gastos da gestão Ricardo Silva repercutem e acendem alerta por fiscalização",n:"Nº 22",c:"Ribeirão Preto",data:"2026-12-26",img:"pagina-22-publicidade.jpg",l:"materia-publicidade-repercussao.html",d:"Valores de maio de 2026 geraram debate nas redes e reforçam a necessidade de a população acompanhar de perto os gastos da Prefeitura."},
   {t:"Licença-paternidade dobra a partir de janeiro de 2027 e poderá chegar a 20 dias em 2029",n:"Nº 21",c:"Trabalho e Direitos",data:"2026-12-26",img:"pagina-21-paternidade.jpg",l:"materia-licenca-paternidade.html",d:"Nova legislação amplia os direitos dos trabalhadores e cria o salário-paternidade, incluindo autônomos e microempreendedores individuais segurados pelo INSS."},
@@ -32,6 +32,11 @@ window.SITE={
   {t:"Prefeitura revoga lote de R$ 22,7 milhões em licitação da zeladoria",n:"Post",c:"Licitações",data:"2026-12-19",img:"assets/jornal/post-pregao-211.jpg",l:"materia-pregao-211-zeladoria.html",d:"O Lote 2 do pregão 211/2026 foi revogado. A licitação está no radar do Tribunal de Contas do Estado de São Paulo."}
  ],
  edicoes:[
+  {titulo:"Edição de 27 de dezembro",data:"2026-12-27",video:"",secoes:{
+   "Ribeirão Preto":[
+    {t:"R$ 2,38 milhões em 26 dias: gestão Ricardo Silva paga agência de publicidade enquanto moradores cobram serviços",f:"Portal da Transparência",d:"Portal da Transparência registra 13 pagamentos à Hold Comunicação entre 1º e 26 de dezembro. Só no dia 17 saíram R$ 1,23 milhão.",l:"materia-publicidade-dezembro.html"}
+   ]
+  }},
   {titulo:"Edição de 26 de dezembro",data:"2026-12-26",video:"",secoes:{
    "Análise política":[
     {t:"DINHEIRO PÚBLICO, LUCRO PRIVADO: Tarcísio aprofunda projeto privatista e prevê R$ 9,3 bilhões para PPPs",f:"Folha de S.Paulo, Alesp",d:"Mesmo diante dos questionamentos sobre os serviços da Sabesp e dos trens metropolitanos, governo paulista prioriza parcerias privadas e amplia compromissos financeiros do Estado com o setor empresarial.",l:"materia-ppps-orcamento-2027.html"}
@@ -104,6 +109,7 @@ window.SITE={
   }}
  ],
  materias:[
+   {t:"R$ 2,38 milhões em 26 dias: gestão Ricardo Silva paga agência de publicidade enquanto moradores cobram serviços",c:"Ribeirão Preto",data:"2026-12-27",img:"foto-publicidade-prefeito.jpg",href:"materia-publicidade-dezembro.html"},
    {t:"DINHEIRO PÚBLICO, LUCRO PRIVADO: Tarcísio aprofunda projeto privatista e prevê R$ 9,3 bilhões para PPPs",c:"Análise política",data:"2026-12-26",img:"foto-ppp-coletiva.jpg",href:"materia-ppps-orcamento-2027.html"},
    {t:"R$ 1,26 milhão em publicidade: gastos da gestão Ricardo Silva repercutem e acendem alerta por fiscalização",c:"Ribeirão Preto",data:"2026-12-26",img:"foto-publicidade-prefeito.jpg",href:"materia-publicidade-repercussao.html"},
    {t:"Licença-paternidade dobra a partir de janeiro de 2027 e poderá chegar a 20 dias em 2029",c:"Trabalho e Direitos",data:"2026-12-26",img:"foto-paternidade-hospital.jpg",href:"materia-licenca-paternidade.html"},

@@ -5,6 +5,9 @@ window.SITE={
  email:"redacaoforadoexpediente@proton.me",
  endpoint:"",
  paginas:[
+  {t:"TCE-SP suspende novamente licitação da gestão Ricardo Silva; em seis dias, valores ultrapassam R$ 63 milhões",n:"Nº 28",c:"Licitações",data:"2026-12-29",img:"pagina-28-tce.jpg",l:"materia-tce-medicamentos.html",d:"Após suspender a contratação para manutenção de escolas municipais, Tribunal de Contas paralisa licitação milionária para aquisição de medicamentos."},
+  {t:"Jornalista que fiscalizava o poder público é assassinado no interior de São Paulo",n:"Nº 27",c:"Fiscalização",data:"2026-12-29",img:"pagina-27-itu.jpg",l:"materia-jornalista-itu.html",d:"Responsável pela página Fiscalizando Itu, Fábio Aparecido dos Santos divulgava denúncias e cobrava explicações de agentes públicos municipais."},
+  {t:"Cinco meses após vendaval, Prefeitura de Ribeirão Preto institui auxílio de R$ 1.200 às famílias atingidas",n:"Nº 26",c:"Ribeirão Preto",data:"2026-12-28",img:"pagina-26-vendaval.jpg",l:"materia-auxilio-vendaval.html",d:"Benefício será pago em parcela única, com recursos estaduais, mas ainda depende de regulamentação municipal."},
   {t:"Ricardo Silva anuncia multas por fogos, mas Prefeitura admitiu não ter protocolo de fiscalização em junho",n:"Nº 25",c:"Ribeirão Preto",data:"2026-12-28",img:"pagina-25-fogos.jpg",l:"materia-fogos-fiscalizacao.html",d:"Documentos obtidos por requerimento da vereadora Perla Müller revelam dificuldades na implementação da Lei Orelha e Otto. Mais de seis meses depois, prefeito precisa apresentar resultados."},
   {t:"Só em dezembro: gestão Ricardo Silva paga R$ 2,38 milhões em publicidade à agência Hold",n:"Nº 24",c:"Ribeirão Preto",data:"2026-12-27",img:"pagina-24-publicidade.jpg",l:"materia-publicidade-dezembro.html",d:"São 13 pagamentos à Hold Comunicação entre 1º e 26 de dezembro. Em um único dia, saíram R$ 1,23 milhão. Enquanto isso, moradores cobram água e serviços básicos."},
   {t:"DINHEIRO PÚBLICO, LUCRO PRIVADO: Tarcísio aprofunda projeto privatista e prevê R$ 9,3 bilhões para PPPs",n:"Nº 23",c:"Análise política",data:"2026-12-26",img:"pagina-23-ppp.jpg",l:"materia-ppps-orcamento-2027.html",d:"Mesmo diante dos questionamentos sobre os serviços da Sabesp e dos trens metropolitanos, governo paulista prioriza parcerias privadas e amplia compromissos financeiros do Estado com o setor empresarial."},
@@ -33,8 +36,17 @@ window.SITE={
   {t:"Prefeitura revoga lote de R$ 22,7 milhões em licitação da zeladoria",n:"Post",c:"Licitações",data:"2026-12-19",img:"assets/jornal/post-pregao-211.jpg",l:"materia-pregao-211-zeladoria.html",d:"O Lote 2 do pregão 211/2026 foi revogado. A licitação está no radar do Tribunal de Contas do Estado de São Paulo."}
  ],
  edicoes:[
+  {titulo:"Edição de 29 de dezembro",data:"2026-12-29",video:"",secoes:{
+   "Licitações":[
+    {t:"TCE-SP suspende novamente licitação da gestão Ricardo Silva; em seis dias, valores ultrapassam R$ 63 milhões",f:"ACidade ON e Rádio Nova Ribeirão",d:"Após suspender a contratação para manutenção de escolas municipais, Tribunal de Contas paralisa licitação milionária para aquisição de medicamentos.",l:"materia-tce-medicamentos.html"}
+   ],
+   "Fiscalização":[
+    {t:"Jornalista que fiscalizava o poder público é assassinado no interior de São Paulo",f:"SJSP, FENAJ, RSF e Jornal de Itu",d:"Responsável pela página Fiscalizando Itu, Fábio Aparecido dos Santos divulgava denúncias e cobrava explicações de agentes públicos municipais.",l:"materia-jornalista-itu.html"}
+   ]
+  }},
   {titulo:"Edição de 28 de dezembro",data:"2026-12-28",video:"",secoes:{
    "Ribeirão Preto":[
+    {t:"Cinco meses após vendaval, Prefeitura de Ribeirão Preto institui auxílio de R$ 1.200 às famílias atingidas",f:"Diário Oficial nº 12.550",d:"Benefício será pago em parcela única, com recursos estaduais, mas ainda depende de regulamentação municipal.",l:"materia-auxilio-vendaval.html"},
     {t:"Ricardo Silva anuncia multas por fogos, mas Prefeitura admitiu não ter protocolo de fiscalização em junho",f:"Processo PMRP 2026/111063",d:"Documentos obtidos por requerimento da vereadora Perla Müller revelam dificuldades na implementação da Lei Orelha e Otto. Mais de seis meses depois, prefeito precisa apresentar resultados.",l:"materia-fogos-fiscalizacao.html"}
    ]
   }},
@@ -115,6 +127,9 @@ window.SITE={
   }}
  ],
  materias:[
+   {t:"TCE-SP suspende novamente licitação da gestão Ricardo Silva; em seis dias, valores ultrapassam R$ 63 milhões",c:"Licitações",data:"2026-12-29",img:"foto-tce-prefeito.jpg",href:"materia-tce-medicamentos.html"},
+   {t:"Jornalista que fiscalizava o poder público é assassinado no interior de São Paulo",c:"Fiscalização",data:"2026-12-29",img:"foto-itu-fabio.jpg",href:"materia-jornalista-itu.html"},
+   {t:"Cinco meses após vendaval, Prefeitura de Ribeirão Preto institui auxílio de R$ 1.200 às famílias atingidas",c:"Ribeirão Preto",data:"2026-12-28",img:"foto-vendaval-destrocos.jpg",href:"materia-auxilio-vendaval.html"},
    {t:"Ricardo Silva anuncia multas por fogos, mas Prefeitura admitiu não ter protocolo de fiscalização em junho",c:"Ribeirão Preto",data:"2026-12-28",img:"foto-fogos-capa.jpg",href:"materia-fogos-fiscalizacao.html"},
    {t:"Só em dezembro: gestão Ricardo Silva paga R$ 2,38 milhões em publicidade à agência Hold",c:"Ribeirão Preto",data:"2026-12-27",img:"foto-pub-dez-capa.jpg",href:"materia-publicidade-dezembro.html"},
    {t:"DINHEIRO PÚBLICO, LUCRO PRIVADO: Tarcísio aprofunda projeto privatista e prevê R$ 9,3 bilhões para PPPs",c:"Análise política",data:"2026-12-26",img:"foto-ppp-coletiva.jpg",href:"materia-ppps-orcamento-2027.html"},

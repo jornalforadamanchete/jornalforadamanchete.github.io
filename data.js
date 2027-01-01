@@ -5,6 +5,7 @@ window.SITE={
  email:"redacaoforadoexpediente@proton.me",
  endpoint:"",
  paginas:[
+  {t:"O Rio no escuro e a Faria Lima no negócio: quem está por trás da Light?",n:"Nº 34",c:"Rio de Janeiro",data:"2027-01-01",img:"pagina-34-light.jpg",l:"materia-light-apagao.html",d:"A concessionária, privatizada em 1996, iniciou 2027 com cerca de 42 mil imóveis sem energia no Rio, em plena onda de calor extremo."},
   {t:"Governo Tarcísio: DER autoriza material mais barato, mas mantém preço antigo. Diferença pode chegar a R$ 50 milhões",n:"Nº 33",c:"São Paulo",data:"2027-01-01",img:"pagina-33-der.jpg",l:"materia-der-asfalto.html",d:"Departamento permitiu a troca do material usado na pavimentação sem reduzir o preço contratado. Técnicos do próprio órgão alertaram para risco de prejuízo."},
   {t:"Músico dos Meninos de Bonfim é gerente na Prefeitura de Ribeirão; dupla entrou na programação oficial da cidade",n:"Nº 32",c:"Ribeirão Preto",data:"2026-12-31",img:"pagina-32-bonfim.jpg",l:"materia-meninos-de-bonfim.html",d:"Luis Augusto Tasso Pallaretti foi nomeado para cargo comissionado em 2025. Em junho de 2026, a dupla foi anunciada nos 170 anos do município. Eventual cachê ainda não foi confirmado."},
   {t:"Câmara aprova projeto que obriga municípios a planejar a arborização urbana e combater o calor extremo",n:"Nº 31",c:"Cidade",data:"2026-12-31",img:"pagina-31-arborizacao.jpg",l:"materia-arborizacao-urbana.html",d:"Proposta estabelece planejamento de longo prazo, proteção da cobertura vegetal e participação popular nas decisões sobre a retirada de árvores."},
@@ -42,6 +43,9 @@ window.SITE={
  ],
  edicoes:[
   {titulo:"Edição de 1º de janeiro",data:"2027-01-01",video:"",secoes:{
+   "Rio de Janeiro":[
+    {t:"O Rio no escuro e a Faria Lima no negócio: quem está por trás da Light?",f:"Light; UOL",d:"A concessionária, privatizada em 1996, iniciou 2027 com cerca de 42 mil imóveis sem energia no Rio, em plena onda de calor extremo.",l:"materia-light-apagao.html"}
+   ],
    "São Paulo":[
     {t:"Governo Tarcísio: DER autoriza material mais barato, mas mantém preço antigo. Diferença pode chegar a R$ 50 milhões",f:"Metrópoles",d:"Departamento permitiu a troca do material usado na pavimentação sem reduzir o preço contratado. Técnicos do próprio órgão alertaram para risco de prejuízo.",l:"materia-der-asfalto.html"}
    ]
@@ -153,6 +157,7 @@ window.SITE={
   }}
  ],
  materias:[
+   {t:"O Rio no escuro e a Faria Lima no negócio: quem está por trás da Light?",c:"Rio de Janeiro",data:"2027-01-01",img:"foto-light-rocinha.jpg",href:"materia-light-apagao.html"},
    {t:"Governo Tarcísio: DER autoriza material mais barato, mas mantém preço antigo. Diferença pode chegar a R$ 50 milhões",c:"São Paulo",data:"2027-01-01",img:"foto-der-obra.jpg",href:"materia-der-asfalto.html"},
    {t:"Músico dos Meninos de Bonfim é gerente na Prefeitura de Ribeirão; dupla entrou na programação oficial da cidade",c:"Ribeirão Preto",data:"2026-12-31",img:"foto-bonfim-video.jpg",href:"materia-meninos-de-bonfim.html"},
    {t:"Câmara aprova projeto que obriga municípios a planejar a arborização urbana e combater o calor extremo",c:"Cidade",data:"2026-12-31",img:"foto-arvore-plantio.jpg",href:"materia-arborizacao-urbana.html"},

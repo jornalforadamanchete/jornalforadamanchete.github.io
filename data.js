@@ -5,6 +5,11 @@ window.SITE={
  email:"redacaoforadoexpediente@proton.me",
  endpoint:"",
  paginas:[
+  {t:"Governo Tarcísio: DER autoriza material mais barato, mas mantém preço antigo. Diferença pode chegar a R$ 50 milhões",n:"Nº 33",c:"São Paulo",data:"2027-01-01",img:"pagina-33-der.jpg",l:"materia-der-asfalto.html",d:"Departamento permitiu a troca do material usado na pavimentação sem reduzir o preço contratado. Técnicos do próprio órgão alertaram para risco de prejuízo."},
+  {t:"Músico dos Meninos de Bonfim é gerente na Prefeitura de Ribeirão; dupla entrou na programação oficial da cidade",n:"Nº 32",c:"Ribeirão Preto",data:"2026-12-31",img:"pagina-32-bonfim.jpg",l:"materia-meninos-de-bonfim.html",d:"Luis Augusto Tasso Pallaretti foi nomeado para cargo comissionado em 2025. Em junho de 2026, a dupla foi anunciada nos 170 anos do município. Eventual cachê ainda não foi confirmado."},
+  {t:"Câmara aprova projeto que obriga municípios a planejar a arborização urbana e combater o calor extremo",n:"Nº 31",c:"Cidade",data:"2026-12-31",img:"pagina-31-arborizacao.jpg",l:"materia-arborizacao-urbana.html",d:"Proposta estabelece planejamento de longo prazo, proteção da cobertura vegetal e participação popular nas decisões sobre a retirada de árvores."},
+  {t:"EPTV e ACidade ON são do mesmo grupo; Prefeitura registrou R$ 490 mil brutos em publicidade para a EPTV em um mês",n:"Nº 30",c:"Ribeirão Preto",data:"2026-12-30",img:"pagina-30-eptv.jpg",l:"materia-eptv-publicidade.html",d:"Dados de maio de 2026 reúnem 16 notas intermediadas pela agência Hold. O Fora do Expediente questiona o desaparecimento de um comentário crítico em publicação do ACidade ON."},
+  {t:"Representação pede auditoria no patrimônio de R$ 1,2 bilhão do IPM e cita prefeito e cinco vereadores",n:"Nº 29",c:"Ribeirão Preto",data:"2026-12-30",img:"pagina-29-ipm.jpg",l:"materia-ipm-representacao.html",d:"Documento protocolado na Câmara de Ribeirão Preto cobra prestação de contas aos servidores e pede apuração de responsabilidades. Não há conclusão sobre irregularidades."},
   {t:"TCE-SP suspende novamente licitação da gestão Ricardo Silva; em seis dias, valores ultrapassam R$ 63 milhões",n:"Nº 28",c:"Licitações",data:"2026-12-29",img:"pagina-28-tce.jpg",l:"materia-tce-medicamentos.html",d:"Após suspender a contratação para manutenção de escolas municipais, Tribunal de Contas paralisa licitação milionária para aquisição de medicamentos."},
   {t:"Jornalista que fiscalizava o poder público é assassinado no interior de São Paulo",n:"Nº 27",c:"Fiscalização",data:"2026-12-29",img:"pagina-27-itu.jpg",l:"materia-jornalista-itu.html",d:"Responsável pela página Fiscalizando Itu, Fábio Aparecido dos Santos divulgava denúncias e cobrava explicações de agentes públicos municipais."},
   {t:"Cinco meses após vendaval, Prefeitura de Ribeirão Preto institui auxílio de R$ 1.200 às famílias atingidas",n:"Nº 26",c:"Ribeirão Preto",data:"2026-12-28",img:"pagina-26-vendaval.jpg",l:"materia-auxilio-vendaval.html",d:"Benefício será pago em parcela única, com recursos estaduais, mas ainda depende de regulamentação municipal."},
@@ -36,6 +41,27 @@ window.SITE={
   {t:"Prefeitura revoga lote de R$ 22,7 milhões em licitação da zeladoria",n:"Post",c:"Licitações",data:"2026-12-19",img:"assets/jornal/post-pregao-211.jpg",l:"materia-pregao-211-zeladoria.html",d:"O Lote 2 do pregão 211/2026 foi revogado. A licitação está no radar do Tribunal de Contas do Estado de São Paulo."}
  ],
  edicoes:[
+  {titulo:"Edição de 1º de janeiro",data:"2027-01-01",video:"",secoes:{
+   "São Paulo":[
+    {t:"Governo Tarcísio: DER autoriza material mais barato, mas mantém preço antigo. Diferença pode chegar a R$ 50 milhões",f:"Metrópoles",d:"Departamento permitiu a troca do material usado na pavimentação sem reduzir o preço contratado. Técnicos do próprio órgão alertaram para risco de prejuízo.",l:"materia-der-asfalto.html"}
+   ]
+  }},
+  {titulo:"Edição de 31 de dezembro",data:"2026-12-31",video:"",secoes:{
+   "Ribeirão Preto":[
+    {t:"Músico dos Meninos de Bonfim é gerente na Prefeitura de Ribeirão; dupla entrou na programação oficial da cidade",f:"Diário Oficial nº 12.254; Prefeitura de Ribeirão Preto",d:"Luis Augusto Tasso Pallaretti foi nomeado para cargo comissionado em 2025. Em junho de 2026, a dupla foi anunciada nos 170 anos do município. Eventual cachê ainda não foi confirmado.",l:"materia-meninos-de-bonfim.html"}
+   ],
+   "Cidade":[
+    {t:"Câmara aprova projeto que obriga municípios a planejar a arborização urbana e combater o calor extremo",f:"Agência Câmara; PL 4.309/2021",d:"Proposta estabelece planejamento de longo prazo, proteção da cobertura vegetal e participação popular nas decisões sobre a retirada de árvores.",l:"materia-arborizacao-urbana.html"}
+   ]
+  }},
+  {titulo:"Edição de 30 de dezembro",data:"2026-12-30",video:"",secoes:{
+   "Ribeirão Preto":[
+    {t:"EPTV e ACidade ON são do mesmo grupo; Prefeitura registrou R$ 490 mil brutos em publicidade para a EPTV em um mês",f:"Portal da Transparência e ACidade ON",d:"Dados de maio de 2026 reúnem 16 notas intermediadas pela agência Hold. O Fora do Expediente questiona o desaparecimento de um comentário crítico em publicação do ACidade ON.",l:"materia-eptv-publicidade.html"}
+   ],
+   "Ribeirão Preto":[
+    {t:"Representação pede auditoria no patrimônio de R$ 1,2 bilhão do IPM e cita prefeito e cinco vereadores",f:"Representação nº 61699/2026",d:"Documento protocolado na Câmara de Ribeirão Preto cobra prestação de contas aos servidores e pede apuração de responsabilidades. Não há conclusão sobre irregularidades.",l:"materia-ipm-representacao.html"}
+   ]
+  }},
   {titulo:"Edição de 29 de dezembro",data:"2026-12-29",video:"",secoes:{
    "Licitações":[
     {t:"TCE-SP suspende novamente licitação da gestão Ricardo Silva; em seis dias, valores ultrapassam R$ 63 milhões",f:"ACidade ON e Rádio Nova Ribeirão",d:"Após suspender a contratação para manutenção de escolas municipais, Tribunal de Contas paralisa licitação milionária para aquisição de medicamentos.",l:"materia-tce-medicamentos.html"}
@@ -127,6 +153,11 @@ window.SITE={
   }}
  ],
  materias:[
+   {t:"Governo Tarcísio: DER autoriza material mais barato, mas mantém preço antigo. Diferença pode chegar a R$ 50 milhões",c:"São Paulo",data:"2027-01-01",img:"foto-der-obra.jpg",href:"materia-der-asfalto.html"},
+   {t:"Músico dos Meninos de Bonfim é gerente na Prefeitura de Ribeirão; dupla entrou na programação oficial da cidade",c:"Ribeirão Preto",data:"2026-12-31",img:"foto-bonfim-video.jpg",href:"materia-meninos-de-bonfim.html"},
+   {t:"Câmara aprova projeto que obriga municípios a planejar a arborização urbana e combater o calor extremo",c:"Cidade",data:"2026-12-31",img:"foto-arvore-plantio.jpg",href:"materia-arborizacao-urbana.html"},
+   {t:"EPTV e ACidade ON são do mesmo grupo; Prefeitura registrou R$ 490 mil brutos em publicidade para a EPTV em um mês",c:"Ribeirão Preto",data:"2026-12-30",img:"og-ep.png",href:"materia-eptv-publicidade.html"},
+   {t:"Representação pede auditoria no patrimônio de R$ 1,2 bilhão do IPM e cita prefeito e cinco vereadores",c:"Ribeirão Preto",data:"2026-12-30",img:"foto-ipm-fachada.jpg",href:"materia-ipm-representacao.html"},
    {t:"TCE-SP suspende novamente licitação da gestão Ricardo Silva; em seis dias, valores ultrapassam R$ 63 milhões",c:"Licitações",data:"2026-12-29",img:"foto-tce-prefeito.jpg",href:"materia-tce-medicamentos.html"},
    {t:"Jornalista que fiscalizava o poder público é assassinado no interior de São Paulo",c:"Fiscalização",data:"2026-12-29",img:"foto-itu-fabio.jpg",href:"materia-jornalista-itu.html"},
    {t:"Cinco meses após vendaval, Prefeitura de Ribeirão Preto institui auxílio de R$ 1.200 às famílias atingidas",c:"Ribeirão Preto",data:"2026-12-28",img:"foto-vendaval-destrocos.jpg",href:"materia-auxilio-vendaval.html"},
